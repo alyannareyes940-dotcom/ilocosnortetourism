@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Best of Culture and Nature - Ilocos Norte Tourism and Delicacy</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url("picture/back.jpg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        
+       .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #CD0BF4;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 25px;
+}
+
+        .sidenav a {
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .sidenav a:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+
+        .openbtn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #CD0BF4;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .openbtn:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+
+     section {
+    position: absolute;       
+    bottom: 100px;             
+    left: 50%;              
+    transform: translateX(-50%); 
+    max-width: 600px;         
+    background-color: rgba(0, 0, 0, 0.3); 
+    padding: 30px;
+    border-radius: 15px;
+    color: white;              
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+    text-align: center;       
+}
+        h2, h3 {
+            color: #63D3F8;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: WHITE;
+        }
+        footer {
+   background-color: rgba(255, 255, 255, 0); 
+   color: white; 
+   text-align: center;
+   font-size: 0.7rem;  
+   padding: 0.5px;        
+   position: fixed;
+   bottom: 0;
+   width: 100%;
+}
+
+    </style>
+</head>
+<body>
+   
+    <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+   
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" onclick="closeNav()">Close ×</a>
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="product.html">Product</a>
+        <a href="teamlist.html">Team</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ/Blog</a>
+    </div>
+
+    <section>
+        <h2>Welcome to Ilocos Norte!</h2>
+        <p>Discover breathtaking landscapes, rich culture, and mouthwatering delicacies. 
+        This website will take you on a journey through the wonders of Ilocos Norte.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Ilocos Norte Tourism Project | BSIT 2 Web Development</p>
+    </footer>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "125px";
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+    </script>
+</body>
+</html>

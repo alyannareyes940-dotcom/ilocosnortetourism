@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Ilocos Norte</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url("picture/backdrop.png") no-repeat center center fixed;
+            background-size: cover;
+        }
+        .sidenav {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #CD0BF4;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 25px;
+            z-index: 1000;
+        }
+        .sidenav a {
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .sidenav a:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        .openbtn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #CD0BF4;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            z-index: 1001;
+        }
+        .openbtn:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        section {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 95%; /* Increased width */
+            max-width: 1000px;
+            min-height: 85vh; 
+            max-height: 90vh; 
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            margin: 20px;
+            border-radius: 20px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            text-align: center;
+            overflow-y: auto;
+            box-sizing: border-box;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+        }
+        h2 {
+            color: #63D3F8;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #63D3F8;
+            font-size: 1.5em;
+            margin: 30px 0 15px 0;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: white;
+            margin-bottom: 25px;
+            word-wrap: break-word;
+        }
+        img {
+            width: 75%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 15px;
+            margin: 25px auto;
+            display: block;
+            border: 4px solid rgba(255,255,255,0.8);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .highlight {
+            font-size: 18px;
+            font-weight: bold;
+            background: rgba(99, 211, 248, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        footer {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            text-align: center;
+            font-size: 0.8rem;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            z-index: 999;
+        }
+        @media (max-width: 768px) {
+            section {
+                width: 98%;
+                padding: 20px;
+                margin: 10px;
+                min-height: 90vh;
+            }
+            img {
+                width: 90%;
+            }
+            h2 { font-size: 1.8em; }
+            h3 { font-size: 1.3em; }
+        }
+        footer {
+            background-color: rgba(255, 255, 255, 0);
+            color: white;
+            text-align: center;
+            font-size: 0.7rem;
+            padding: 0.5px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+   
+    <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+   
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" onclick="closeNav()">× Close</a>
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="product.html">Product</a>
+        <a href="teamlist.html">Team</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ/Blog</a>
+    </div>
+
+    <section>
+        <h2>Discover Ilocos Norte</h2>
+        <p>
+            Ilocos Norte is a province at the northern tip of Luzon, celebrated for its breathtaking landscapes, 
+            rich cultural heritage, and mouthwatering delicacies. It is a land where history and modernity blend seamlessly, 
+            offering visitors a unique travel experience filled with adventure, relaxation, and flavor.
+        </p>
+
+        <h3>Must-Visit Tourist Spots</h3>
+        <p>
+            <strong>Paoay Church</strong> – A UNESCO World Heritage Site, this centuries-old baroque church 
+            stands as a symbol of faith and resilience.<br><br>
+            
+            <strong>Bangui Windmills</strong> – The first wind farm in Southeast Asia! These towering giants 
+            line the coast, blending sustainability with scenic views.<br><br>
+            
+            <strong>Paoay Sand Dunes</strong> – Ride a 4x4 or try sandboarding across this desert-like playground.<br><br>
+            
+            <strong>Pagudpud Beaches</strong> – Known as the "Boracay of the North," Pagudpud offers 
+            powdery white sands and turquoise waters.<br><br>
+            
+            <strong>Malacañang of the North</strong> – Once the official residence of former President Marcos, 
+            this mansion by the lake now welcomes visitors to explore its history.
+        </p>
+
+        <h3>Ilocano Delicacies You'll Love</h3>
+        <p>
+            <strong>Batac Empanada</strong> – Crispy orange shell stuffed with longganisa, egg, and papaya.<br><br>
+            <strong>Bagnet</strong> – Deep-fried pork belly, golden and crunchy.<br><br>
+            <strong>Pinakbet</strong> – A healthy mix of local vegetables flavored with bagoong.<br><br>
+            <strong>Ilocos Longganisa</strong> – Garlicky, savory sausages.<br><br>
+            <strong>Tupig</strong> – Sweet rice delicacy grilled in banana leaves.
+        </p>
+
+        <h3>Festivals & Culture</h3>
+        <p>
+            <em>Tan-ok ni Ilocano Festival</em> – A showcase of Ilocano creativity and pride.<br><br>
+            <em>La Virgen Milagrosa Festival</em> – A spiritual celebration filled with devotion.<br><br>
+            Every festival is a chance to witness the artistry and joy of the Ilocano people.
+        </p>
+
+        <div class="highlight">
+            Whether you're chasing adventure, savoring authentic Filipino cuisine, or immersing yourself in vibrant culture, 
+            Ilocos Norte welcomes you with open arms and unforgettable experiences!
+        </div>
+        
+        <img src="picture/maps.jpg" alt="Map of Ilocos Norte Tourist Spots">
+    </section>
+
+    <footer>
+        <p>© 2026 Ilocos Norte Tourism Project | BSIT 2 Web Development - Cagayan State University</p>
+    </footer>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "250px"; 
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+        // Close sidebar when clicking outside
+        window.onclick = function(event) {
+            var sidenav = document.getElementById("mySidenav");
+            var openbtn = document.querySelector(".openbtn");
+            if (event.target != openbtn && event.target != sidenav && !sidenav.contains(event.target)) {
+                closeNav();
+            }
+        }
+    </script>
+</body>
+</html>

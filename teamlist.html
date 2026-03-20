@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student List</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("picture/backdrop.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+        .sidenav {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #CD0BF4;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 25px;
+            z-index: 1000;
+        }
+        .sidenav a {
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .sidenav a:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        .openbtn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #CD0BF4;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            z-index: 1001;
+        }
+        .openbtn:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+
+    section {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 1000px;
+      min-height: 85vh;
+      max-height: 90vh;
+      background-color: rgba(0, 0, 0, 0.5); 
+      border: 2px solid rgba(255,255,255,0.3); 
+      padding: 30px;
+      border-radius: 20px;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+      text-align: center;
+      overflow-y: auto;
+      box-sizing: border-box;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: bold;
+      color: #E88FFA;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .student-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .student-card {
+      background: white;
+      border: 3px solid #CD0BF4;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 300px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .student-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      border-color: #E88FFA;
+    }
+
+    .student-card img {
+      width: 100%;
+      height: auto;
+      max-height: 250px;
+      object-fit: contain; 
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .student-card h3 {
+      margin: 5px 0;
+      color: #333;
+    }
+
+    .student-card p {
+      font-size: 14px;
+      color: #666;
+    }
+
+  </style>
+</head>
+<body>
+   
+    <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+   
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" onclick="closeNav()">× Close</a>
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="product.html">Product</a>
+        <a href="teamlist.html">Team</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ/Blog</a>
+    </div>
+
+  <section>
+    <h1>Meet our Team</h1>
+    <div class="student-list">
+      <div class="student-card">
+        <img src="picture/ac.jpg" alt="Student 1">
+        <h3>Alyanna Carleyn R. Garcia</h3>
+        <p>ID: 24-12983</p>
+        <p>Role:Leader/Coder/Designer </p>
+      </div>
+
+      <div class="student-card">
+        <img src="picture/ira.jpg" alt="Student 2">
+        <h3>Ira Faye G. Usigan</h3>
+        <p>ID: 24-21500</p>
+        <p>Role:Coder/Designer </p>
+      </div>
+
+      <div class="student-card">
+        <img src="picture/rose.jpg" alt="Student 3">
+        <h3>Rose Jean Guya</h3>
+        <p>ID: 24-20764</p>
+        <p>Role:Editor/Researcher </p>
+      </div>
+
+      <div class="student-card">
+        <img src="picture/rha.jpg" alt="Student 4">
+        <h3>Rhadelyn M. Pedro</h3>
+        <p>ID: 24-21151</p>
+        <p>Role:Content Writer/Researcher </p>
+      </div>
+
+      <div class="student-card">
+        <img src="picture/bini.jpg" alt="Student 5">
+        <h3>Krizzel Joy Ascueta</h3>
+        <p>ID: 24-20582</p>
+        <p>Role:Content Writer/Researcher </p>
+      </div>
+    </div>
+        <footer>
+        <p>© 2026 Ilocos Norte Tourism Project | BSIT 2 Web Development - Cagayan State University</p>
+    </footer>
+      <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "125px";
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+    </script>
+  </section>
+</body>
+</html>

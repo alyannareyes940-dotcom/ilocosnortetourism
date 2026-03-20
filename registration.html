@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilocos Norte Registration</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url("picture/backdrop.png") no-repeat center center fixed;
+            background-size: cover;
+        }
+        .sidenav {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #CD0BF4;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 25px;
+        }
+        .sidenav a {
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .sidenav a:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        .openbtn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #CD0BF4;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .openbtn:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        section {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 600px;
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            text-align: center;
+        }
+        h2, h3 {
+            color: #63D3F8;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: white;
+        }
+        input, textarea, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #CD0BF4;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #E88FFA;
+            color: black;
+        }
+        .success {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: rgba(99, 211, 248, 0.3);
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+            border: 2px solid #63D3F8;
+            text-align: center;
+        }
+        #success:target {
+            display: block;
+        }
+        footer {
+            background-color: rgba(255, 255, 255, 0);
+            color: white;
+            text-align: center;
+            font-size: 0.7rem;
+            padding: 0.5px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+   
+    <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+  
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" onclick="closeNav()">Close ×</a>
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="product.html">Product</a>
+        <a href="teamlist.html">Team</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ/Blog</a>
+    </div>
+
+    <section>
+        <h2>Join Our Ilocos Norte Adventure!</h2>
+        <form action="#success" method="get">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="phone">Contact Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="09XX-XXX-XXXX" required>
+
+            <label for="tour">Choose Your Tour Package:</label>
+            <select id="tour" name="tour">
+                <option value="paoay">Paoay Church & Sand Dunes</option>
+                <option value="pagudpud">Pagudpud Beaches</option>
+                <option value="batac">Batac Empanada & Longganisa and other foods</option>
+                <option value="laoag">Laoag City Tour</option>
+                <option value="ilocos norte">Ilocos New Tourist Destination Tour</option>
+                 <option value="ilocos">Land Tour </option>
+            </select>
+
+            <label for="message">Special Requests:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us your preferences..."></textarea>
+
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+        </form>
+
+        <div id="success" class="success">
+            Registration Successfully Completed!<br>
+            Thank you for joining our Ilocos Norte adventure!
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ilocos Norte Tourism | Discover Culture, Food & Fun!</p>
+    </footer>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "125px";
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+    </script>
+</body>
+</html>

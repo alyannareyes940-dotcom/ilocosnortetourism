@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ilocos Norte Products</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("picture/backdrop.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .sidenav {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #CD0BF4;
+      overflow-x: hidden;
+      transition: 0.5s;
+      padding-top: 25px;
+      z-index: 1000;
+    }
+    .sidenav a {
+      display: block;
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      text-align: center;
+    }
+    .sidenav a:hover {
+      background-color: #E88FFA;
+      color: black;
+    }
+    .openbtn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #CD0BF4;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+      z-index: 1001;
+    }
+    .openbtn:hover {
+      background-color: #E88FFA;
+      color: black;
+    }
+
+    section {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      max-width: 1200px;
+      min-height: 85vh;
+      max-height: 90vh;
+      background-color: rgba(0, 0, 0, 0.5); 
+      border: 2px solid rgba(255,255,255,0.3); 
+      padding: 30px;
+      border-radius: 20px;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+      text-align: center;
+      overflow-y: auto;
+      box-sizing: border-box;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: bold;
+      color: #E88FFA;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); 
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .product-card {
+      background: white;
+      border: 3px solid #CD0BF4;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 300px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      border-color: #E88FFA;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      max-height: 250px;
+      object-fit: cover; 
+      border-radius: 8px;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    .product-card h3 {
+      margin: 5px 0;
+      color: #333;
+    }
+
+    .product-card p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #CD0BF4;
+      margin-top: 8px;
+    }
+   
+
+
+  </style>
+</head>
+<body>
+   
+  <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+  <div id="mySidenav" class="sidenav">
+    <a href="javascript:void(0)" onclick="closeNav()">× Close</a>
+    <a href="homepage.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="video.html">Video</a>
+    <a href="audio.html">Audio</a>
+    <a href="product.html">Product</a>
+    <a href="teamlist.html">Team</a>
+    <a href="registration.html">Registration</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ/Blog</a>
+  </div>
+
+  <section>
+    <h1> Products We Offer </h1>
+    <div class="product-list">
+      
+      <div class="product-card">
+        <a href="picture/bag.jpg" target="_blank"><img src="picture/bag.jpg" alt="Binako Bag"></a>
+        <h3>Binako Bag</h3>
+        <p>Featuring the hypnotic “binakol” weave pattern from Ilocos.</p>
+        <p class="price">₱450</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/bamboo.jpg" target="_blank"><img src="picture/bamboo.jpg" alt="Bamboo Craft"></a>
+        <h3>Bamboo Craft</h3>
+        <p>Handcrafted bamboo items showcasing Ilocano artistry.</p>
+        <p class="price">₱450</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/banagar.jpg" target="_blank"><img src="picture/banagar.jpg" alt="Banagar Vinegar"></a>
+        <h3>Banagar Vinegar</h3>
+        <p>Traditional Ilocano vinegar with a tangy flavor.</p>
+        <p class="price">₱80</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/biscocho.jpg" target="_blank"><img src="picture/biscocho.jpg" alt="Biscocho"></a>
+        <h3>Biscocho</h3>
+        <p>Crispy baked bread with a sweet buttery taste.</p>
+        <p class="price">₱90</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/bugnay.jpg" target="_blank"><img src="picture/bugnay.jpg" alt="Bugnay Wine"></a>
+        <h3>Bugnay Wine</h3>
+        <p>Traditional Ilocano fruit wine with a rich flavor.</p>
+        <p class="price">₱300</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/coconut.jpg" target="_blank"><img src="picture/coconut.jpg" alt="Coconut Shellcraft"></a>
+        <h3>Coconut Shellcraft</h3>
+        <p>Creative crafts made from coconut shells.</p>
+        <p class="price">₱215</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/damil.jpg" target="_blank"><img src="picture/damil.jpg" alt="Damili Crafts"></a>
+        <h3>Damili Crafts</h3>
+        <p>Traditional pottery from Ilocos Norte.</p>
+        <p class="price">₱375</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/garlic.jpg" target="_blank"><img src="picture/garlic.jpg" alt="Garlic Noodles"></a>
+        <h3>Garlic Noodles</h3>
+        <p>Delicious noodles infused with Ilocano garlic.</p>
+        <p class="price">₱75</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/saluyot chips.jpg" target="_blank"><img src="picture/saluyot chips.jpg" alt="Saluyot Chips"></a>
+        <h3>Saluyot Chips</h3>
+        <p>Crispy and nutritious chips made from saluyot leaves.</p>
+        <p class="price">₱75</p>
+      </div>
+
+      <div class="product-card">
+        <a href="picture/siwawer.jpg" target="_blank"><img src="picture/siwawer.jpg" alt="Siwawer Honey"></a>
+        <h3>Siwawer Honey</h3>
+        <p>Pure Ilocano honey harvested from native bees.</p>
+        <p class="price">₱175</p>
+      </div>
+
+   
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "125px";
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+
+    </script>
+</body>
+</html>  
